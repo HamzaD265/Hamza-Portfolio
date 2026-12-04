@@ -192,15 +192,6 @@ header {
     overflow: hidden; /* عشان أطراف الصورة متطلعش بره الإطار الدائري */
 }
 
-    background-color: var(--card-bg);
-    border-radius: 16px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 72px;
-    color: var(--neon-blue);
-}
-
 /* Works Section */
 .works-section {
     padding: 80px 24px;
